@@ -1,0 +1,57 @@
+# Build outputs and caches
+[Bb]in/
+[Oo]bj/
+[Tt]arget/
+[Bb]uild/
+[Dd]ist/
+TestResults/
+[Tt]est[Rr]esult*/
+__pycache__/
+*.py[cod]
+*$py.class
+*.class
+
+# Committed libraries, packages, and virtualenvs
+packages/
+node_modules/
+venv/
+.venv/
+env/
+ENV/
+
+# Third-party binaries
+*.dll
+*.exe
+*.pdb
+*.jar
+*.so
+*.dylib
+*.nupkg
+
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+MicrosoftWebDriver*
+
+# IDE and editor metadata
+.vs/
+.metadata/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
